@@ -1,0 +1,102 @@
+export const ARTICLES = [
+  {
+    id: 1,
+    category: "Society",
+    categoryColor: "#1B4F8A",
+    tag: "Analysis",
+    title: "The Naturalistic Roots of Social Hierarchy",
+    summary: "Across virtually every human society, patterns of dominance emerge with striking consistency. What does biology actually have to say about why?",
+    author: "Marcus Webb",
+    imageSeed: "mountains-forest-1",
+    featured: true,
+    readTime: "8 min"
+  },
+  {
+    id: 2,
+    category: "Philosophy",
+    categoryColor: "#1A6B3C",
+    tag: "Deep Dive",
+    title: "Consciousness Remains Science's Hardest Problem",
+    summary: "Decades of neuroscience have mapped the brain in extraordinary detail. Yet why there is something it is like to be you remains profoundly unanswered.",
+    author: "Claire Ashford",
+    imageSeed: "abstract-light-2",
+    readTime: "6 min"
+  },
+  {
+    id: 3,
+    category: "Technology",
+    categoryColor: "#1B4F8A",
+    tag: "Feature",
+    title: "The Economics of Attention in the AI Age",
+    summary: "When intelligence becomes abundant and cheap, what becomes scarce? A new framework for thinking about value in an automated world.",
+    author: "Daniel Okafor",
+    imageSeed: "city-architecture-3",
+    readTime: "7 min"
+  },
+  {
+    id: 4,
+    category: "Politics",
+    categoryColor: "#C8490A",
+    tag: "Opinion",
+    title: "Can Democracy Survive Epistemic Collapse?",
+    summary: "Self-governance requires a shared factual baseline. As that baseline erodes, we may need to ask harder questions about what democracy actually requires.",
+    author: "Sophie Renard",
+    imageSeed: "crowd-city-4",
+    readTime: "5 min"
+  },
+  {
+    id: 5,
+    category: "Science",
+    categoryColor: "#1A6B3C",
+    tag: "Explainer",
+    title: "What Quantum Mechanics Actually Tells Us About Reality",
+    summary: "Most popular accounts of quantum physics miss what makes it genuinely strange. Here is what the physics actually says — and what it doesn't.",
+    author: "James Calloway",
+    imageSeed: "space-stars-5",
+    readTime: "9 min"
+  },
+  {
+    id: 6,
+    category: "Mind",
+    categoryColor: "#1B4F8A",
+    tag: "Research",
+    title: "The Architecture of Belief: Why Minds Resist Change",
+    summary: "New evidence from cognitive science explains why presenting people with more facts so rarely changes minds — and what actually shifts entrenched views.",
+    author: "Priya Nair",
+    imageSeed: "library-books-6",
+    readTime: "6 min"
+  },
+  {
+    id: 7,
+    category: "Philosophy",
+    categoryColor: "#1A6B3C",
+    tag: "Essay",
+    title: "The Evolutionary Paradox of Human Altruism",
+    summary: "Natural selection should favor selfishness. So why do humans regularly sacrifice for strangers, causes, and ideas they will never live to see realized?",
+    author: "Thomas Hale",
+    imageSeed: "nature-hands-7",
+    readTime: "7 min"
+  },
+  {
+    id: 8,
+    category: "Mind",
+    categoryColor: "#1B4F8A",
+    tag: "Analysis",
+    title: "Why Your Intuitions About Probability Are Almost Always Wrong",
+    summary: "From medical testing to courtroom evidence, humans systematically misread chance. Understanding why is one of the most practical things you can do.",
+    author: "Elena Voss",
+    imageSeed: "geometry-math-8",
+    readTime: "5 min"
+  },
+  {
+    id: 9,
+    category: "Society",
+    categoryColor: "#1B4F8A",
+    tag: "Feature",
+    title: "The Long Decline of Boredom and What We Lost With It",
+    summary: "For most of human history, boredom was an inescapable feature of daily life. Its elimination may have cost us something we haven't yet named.",
+    author: "Rafael Cruz",
+    imageSeed: "window-light-9",
+    readTime: "6 min"
+  }
+]
